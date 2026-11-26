@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Film, Sparkles } from 'lucide-react';
+import { Menu, X, Film } from 'lucide-react';
 
 const navLinks = [
   { href: '#work', label: 'Work' },

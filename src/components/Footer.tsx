@@ -1,6 +1,6 @@
 'use client';
 
-import { Film, Mail, MapPin, Phone, Sparkles, Heart } from 'lucide-react';
+import { Film, Mail, MapPin, Sparkles, Heart } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = 2025;

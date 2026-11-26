@@ -2,7 +2,7 @@
 
 import { useState, memo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Play, ExternalLink, Film, Clock, Calendar, Tag, MapPin } from 'lucide-react';
+import { Play, ExternalLink, Film, Calendar } from 'lucide-react';
 import { projects, categories, type Project } from '@/lib/data';
 
 const ProjectCard = memo(function ProjectCard({ project }: { project: Project }) {
@@ -83,7 +83,6 @@ const ProjectCard = memo(function ProjectCard({ project }: { project: Project })
 
 export default function Projects() {
   const [activeCategory, setActiveCategory] = useState('All');
-  const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
 
   const filteredProjects = activeCategory === 'All'
     ? projects
@@ -136,9 +135,7 @@ export default function Projects() {
         <AnimatePresence mode="wait">
           <motion.div
             key={activeCategory}
-            className={viewMode === 'grid'
-              ? 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6'
-              : 'space-y-4'}
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}

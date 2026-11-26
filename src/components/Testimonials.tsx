@@ -30,7 +30,7 @@ export default function Testimonials() {
             Trusted by <span className="text-gradient">Creative Leaders</span>
           </h2>
           <p className="text-muted text-lg max-w-2xl mx-auto">
-            Words from directors, producers, and creatives I've had the privilege to collaborate with.
+            Words from directors, producers, and creatives {"I've"} had the privilege to collaborate with.
           </p>
         </motion.div>
 
@@ -54,7 +54,7 @@ export default function Testimonials() {
               </div>
 
               <blockquote className="text-xl md:text-2xl leading-relaxed mb-8">
-                &ldquo;{testimonials[currentIndex].quote}&rdquo;
+                {"“"}{testimonials[currentIndex].quote}{"”"}
               </blockquote>
 
               <div className="flex items-center gap-4">
